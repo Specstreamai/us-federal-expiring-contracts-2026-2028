@@ -4,27 +4,27 @@
 
 SpecStream, the live web data engine.
 
-The 10,000 highest value active US federal prime contracts whose current period ends between 2026-12-02 and 2028-12-31, with the incumbent contractor, awarding agency and sub agency, NAICS code and sector, obligated and potential value, place of performance, set aside, business size, start date and the award on USAspending.gov. Together they carry $2.13 trillion of potential value. Each one is a recompete: capture teams, teaming partners, subcontractors and investors use it to see which incumbent is up, where and when.
+The 10,000 highest value active US federal prime contracts whose current period ends between 2026-12-02 and 2028-12-31, with the incumbent contractor, awarding agency and sub agency, NAICS code and sector, obligated and potential value, place of performance, set aside, business size, start date and the award on USAspending.gov. Together they carry $2.16 trillion of potential value. Each one is a recompete: capture teams, teaming partners, subcontractors and investors use it to see which incumbent is up, where and when.
 
 ## In numbers
 
 | | |
 |---|---|
 | Contracts | 10,000 |
-| Potential value | $2.13 trillion |
-| Median potential value | $50.9M (smallest $22.0M) |
+| Potential value | $2.16 trillion |
+| Median potential value | $51.6M (smallest $22.3M) |
 | Agencies | 41 |
-| Incumbent contractors | 3,502 |
-| Ending in 2026, 2027, 2028 | 1,027, 7,274, 1,699 |
+| Incumbent contractors | 3,528 |
+| Ending in 2026, 2027, 2028 | 1,033, 7,250, 1,717 |
 
 ## What the data shows
 
-* Department of Defense holds 50.2% of the potential value.
-* The largest incumbent is LOCKHEED MARTIN CORPORATION with $142.5B expiring; the top 10 incumbents hold 32.1%.
+* Department of Defense holds 50.3% of the potential value.
+* The largest incumbent is LOCKHEED MARTIN CORPORATION with $142.4B expiring; the top 10 incumbents hold 31.7%.
 * Facilities Support Services is the largest NAICS sector by value.
-* 34.4% of these contracts sit with a small business.
-* Top agencies by value: Department of Defense $1.07 trillion; Department of Energy $369.6B; Department of Veterans Affairs $120.0B; General Services Administration $116.5B; Department of Homeland Security $98.9B.
-* Top incumbents by value: LOCKHEED MARTIN CORPORATION $142.5B; THE BOEING COMPANY $108.7B; TRIWEST HEALTHCARE ALLIANCE CORP $79.8B; FLUOR MARINE PROPULSION, LLC $59.0B; NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC $56.7B.
+* 33.9% of these contracts sit with a small business.
+* Top agencies by value: Department of Defense $1.09 trillion; Department of Energy $370.7B; Department of Veterans Affairs $120.0B; General Services Administration $116.5B; National Aeronautics and Space Administration $100.0B.
+* Top incumbents by value: LOCKHEED MARTIN CORPORATION $142.4B; THE BOEING COMPANY $108.7B; TRIWEST HEALTHCARE ALLIANCE CORP $79.8B; FLUOR MARINE PROPULSION, LLC $59.0B; NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC $56.7B.
 
 ## Columns
 
