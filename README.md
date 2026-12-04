@@ -54,3 +54,13 @@ The 10,000 highest value active US federal prime contracts whose current period 
 USAspending.gov prime award data, a US government work. Contract descriptions and every contact field are left out; contractors are companies and institutions only. This sample is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/us-federal-expiring-contracts-2026-2028 and Kaggle: https://www.kaggle.com/datasets/specstream/us-federal-expiring-contracts-2026-2028
+
+## Related data and plans
+
+* Expiring contracts refreshed daily: [specstream.ai/data/expiring-contracts](https://specstream.ai/data/expiring-contracts)
+* Open sample with a DOI: [US federal expiring contracts and EU UK public tenders 2026](https://zenodo.org/records/24808928)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
